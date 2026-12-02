@@ -1,9 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <!-- TODO: Replace with production domain -->
-  <url><loc>https://example.com/</loc></url>
-  <url><loc>https://example.com/beer/</loc></url>
-  <url><loc>https://example.com/wine/</loc></url>
-  <url><loc>https://example.com/spirits/</loc></url>
-  <url><loc>https://example.com/contact/</loc></url>
+  <url><loc>https://www.liquorpalacetx.com/</loc></url>
+  <url><loc>https://www.liquorpalacetx.com/wine/</loc></url>
+  <url><loc>https://www.liquorpalacetx.com/spirits/</loc></url>
+  <url><loc>https://www.liquorpalacetx.com/beer/</loc></url>
+  <url><loc>https://www.liquorpalacetx.com/ready-to-drink/</loc></url>
+  <url><loc>https://www.liquorpalacetx.com/mixers/</loc></url>
+  <url><loc>https://www.liquorpalacetx.com/non-alcoholic/</loc></url>
+  <url><loc>https://www.liquorpalacetx.com/products/</loc></url>
+  <url><loc>https://www.liquorpalacetx.com/about/</loc></url>
+  <url><loc>https://www.liquorpalacetx.com/events/</loc></url>
+  <url><loc>https://www.liquorpalacetx.com/contact/</loc></url>
+  <url><loc>https://www.liquorpalacetx.com/shipping-policy/</loc></url>
+  <url><loc>https://www.liquorpalacetx.com/delivery-policy/</loc></url>
+  <url><loc>https://www.liquorpalacetx.com/privacy/</loc></url>
+  <url><loc>https://www.liquorpalacetx.com/terms/</loc></url>
 </urlset>

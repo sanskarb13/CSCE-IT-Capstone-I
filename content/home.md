@@ -1,20 +1,33 @@
 ---
-title: "Liquor Palace — Hand-Picked for McKinney"
-description: "Craft beer, small-batch spirits, and boutique wines hand-selected by people who actually know what's in the bottle. McKinney, TX."
+title: "Liquor Palace | Wine, Spirits & Beer in Texas"
+description: "Shop wine, spirits, beer and ready-to-drink cocktails at Liquor Palace in McKinney, TX. Free in-store pickup at 5951 Alma Rd. 21+ with valid ID."
 ---
 
-# Hand-picked. Staff-recommended. Stocked for McKinney.
+# Welcome to the Palace.
 
-We don't carry everything. We carry the right things.
+A Texas-sized selection of wine, spirits and beer, priced for every day. Shop online, then pick it up at the counter.
 
-## We curate, they warehouse.
+## Find your bottle
 
-Big-box stores carry everything but know nothing about it. We hand-select our inventory — especially local craft beers, small-batch spirits, and boutique wines — and our staff can actually recommend a pairing or a bottle for your budget.
+- **Spirits**: Bourbon to blanco, well to top shelf (Whiskey, Tequila, Vodka, Rum)
+- **Wine**: Weeknight reds to celebration bubbles (Cabernet, Chardonnay, Rosé, Prosecco)
+- **Beer**: Texas favorites, imports and craft (Lager, IPA, Light)
+- **Ready to Drink**: Canned cocktails and seltzers (Seltzers, Margaritas)
+- **Mixers & More**: Everything for the bar cart (Tonic, Bitters)
+- **Non-Alcoholic**: Zero-proof picks for the table
 
-## If we don't carry it, we'll get it.
+## The Texas Pour — Ranch Water, the Palace way
 
-We take special orders and listen to customer requests. Tell us what you're looking for. The big guys can't do that.
+The unofficial drink of a Texas summer. Three ingredients, one tall glass, zero fuss.
 
-## We support your events.
+1. **2 oz** tequila blanco
+2. **1/2** fresh lime, squeezed
+3. **Top** with sparkling mineral water
+4. **Serve** over ice with a lime wedge
 
-Need a keg for a party, a case for a wedding, or a special-occasion bottle? We'll help you plan it, not just sell it to you.
+## Come see us in person
+
+- **Address**: 5951 Alma Rd, McKinney, TX 75070
+- **Hours**: Mon–Sat 10am–9pm · Sunday closed
+- **Phone**: TBD
+- **Pickup**: Free in-store pickup. Bring a valid photo ID, 21+.

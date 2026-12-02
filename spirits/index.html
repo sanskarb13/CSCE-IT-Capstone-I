@@ -3,117 +3,343 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Small-Batch Spirits &amp; Texas Whiskeys — Liquor Palace McKinney</title>
-  <meta name="description" content="Small-batch bourbons, Texas whiskeys, sipping tequilas, and craft spirits hand-picked by our team. McKinney, TX. Special orders welcome.">
-  
-  <meta property="og:title" content="Small-Batch Spirits &amp; Texas Whiskeys — Liquor Palace McKinney">
-  <meta property="og:description" content="Our spirits wall is hand-selected: small-batch bourbons, Texas whiskeys, sipping tequilas, and artisanal spirits in McKinney, TX.">
+  <title>Spirits | Liquor Palace - McKinney, TX</title>
+  <meta name="description" content="Bourbon to blanco, well to top shelf. Hand-selected spirits at Liquor Palace, McKinney, TX.">
+
+  <meta property="og:title" content="Spirits | Liquor Palace - McKinney, TX">
+  <meta property="og:description" content="Bourbon to blanco, well to top shelf. Hand-selected spirits at Liquor Palace, McKinney, TX.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://liquorpalacetx.com/spirits/">
-  <meta property="og:image" content="/og-image.svg">
+  <meta property="og:url" content="https://www.liquorpalacetx.com/spirits/">
+  <meta property="og:image" content="/images/lp-heroA.jpg">
   <meta name="twitter:card" content="summary_large_image">
 
-  <link rel="icon" href="/liquor-palace-icon.svg" type="image/svg+xml">
-  
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <link rel="preload" as="image" href="/images/logo-light.webp" type="image/webp">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
 
   <link rel="stylesheet" href="/src/styles/main.css">
+  <script>if(location.search)document.documentElement.classList.add('is-filtering');</script>
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to main content</a>
-  
-  <header class="site-header" id="site-header">
-    <div class="container">
-      <nav class="nav" aria-label="Main Navigation">
-        <a href="/" class="nav__logo" aria-label="Liquor Palace Home">
-          <img src="/liquor-palace-icon.svg" alt="Liquor Palace Shield Logo" class="nav__logo-img" width="44" height="44">
-          <span>Liquor Palace</span>
-        </a>
-        
-        <button class="nav__toggle" aria-expanded="false" aria-controls="primary-menu" aria-label="Toggle navigation menu">
-          <span class="nav__toggle-bar"></span>
-          <span class="nav__toggle-bar"></span>
-          <span class="nav__toggle-bar"></span>
-        </button>
-        
-        <ul class="nav__links" id="primary-menu" role="list">
-          <li><a href="/" class="nav__link">Home</a></li>
-          <li><a href="/beer/" class="nav__link">Beer</a></li>
-          <li><a href="/wine/" class="nav__link">Wine</a></li>
-          <li><a href="/spirits/" class="nav__link nav__link--active" aria-current="page">Spirits</a></li>
-          <li><a href="/contact/" class="nav__link">Find Us</a></li>
-        </ul>
-      </nav>
+
+  <dialog id="age-gate-dialog" class="age-gate" aria-labelledby="age-gate-title" closedby="none">
+    <div class="age-gate__icon" aria-hidden="true">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true">
+        <path stroke-linecap="round" stroke-linejoin="round" d="m11.25 11.25.041-.02a.75.75 0 0 1 1.063.852l-.708 2.836a.75.75 0 0 0 1.063.853l.041-.021M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Zm-9-3.75h.008v.008H12V8.25Z" />
+      </svg>
     </div>
-  </header>
-  
-  <main id="main-content">
-    <section class="category-hero hero--has-bg" aria-labelledby="category-title" style="padding: clamp(4rem, 7vw, 5.5rem) 0 clamp(3.5rem, 6vw, 4.5rem);">
-      <div class="hero__bg" style="background-image: url('/images/spirits.jpg');" aria-hidden="true"></div>
-      <div class="container hero__content">
-        <span class="badge">Small-Batch &amp; Rare</span>
-        <h1 id="category-title">Small-Batch Spirits &amp; <span class="gold italic">Whiskeys</span></h1>
-        <hr class="gold-rule">
-        <p class="category-hero__intro" style="color: var(--color-cream); max-width: 680px;">
-          This is where we really separate from the big boxes.
-        </p>
+    <h1 class="age-gate__title" id="age-gate-title">Age Verification</h1>
+    <p class="age-gate__copy">Please confirm that you are old enough to consume alcohol.</p>
+    <form method="dialog">
+      <button type="submit" value="enter" class="age-gate__btn" autofocus>Enter</button>
+    </form>
+    <p class="age-gate__note">You must be 21 or older to enter this site.</p>
+  </dialog>
+
+  <header class="site-header">
+    <div class="st-nav-lp">
+      <div class="st-nav-ann">
+        Free in-store pickup ◆ Mon–Sat 10am–9pm ◆ 21+ with valid ID
       </div>
-    </section>
-    
-    <section class="category-content">
-      <div class="container">
-        <div class="category-banner scroll-reveal reveal-on-scroll">
-          <img src="/images/spirits.jpg" alt="Curated collection of small-batch spirits and premium bottles" loading="lazy" width="1000" height="400">
+
+      <div class="st-nav-bar">
+        <div class="st-nav-logo">
+          <a href="/" aria-label="Liquor Palace Home">
+            <picture>
+              <source srcset="/images/logo-light.webp" type="image/webp">
+              <img src="/images/logo-light.png" alt="Liquor Palace" width="180" height="45">
+            </picture>
+          </a>
         </div>
 
-        <div class="category-content__body">
-          <p>
-            Our spirits wall is curated bottle by bottle. Rather than rows of mass-produced dust collectors, you'll find small-batch bourbons, standout Texas distilleries, 100% agave tequilas and mezcals crafted for sipping, aged rums, and aromatic botanical gins that bring classic cocktails to life.
-          </p>
-          <p>
-            We're not here to upsell you. Tell us what you like to drink neat, what cocktail you're mixing, or what occasion you're celebrating, and we will match you with an honest bottle that fits your taste and budget.
-          </p>
-          <p>
-            We also stock fine tobacco and cigar products to complement your selection.
-          </p>
-          
-          <div class="category-cta-box scroll-reveal reveal-on-scroll">
-            <h3>Searching for an allocated or specialty bottle?</h3>
-            <p>
-              Special orders are always welcome. If you have a specific label or bottle in mind that you don't see on the shelf, ask our staff. If it exists in distribution, we can probably get it for you.
-            </p>
-            <a href="/contact/" class="btn btn--primary">Request a Bottle</a>
-          </div>
+        <nav class="st-nav-menu" aria-label="Primary">
+          <ul class="slot-nav-links">
+            <li><a class="slot-nav-menu-link" href="/wine/">Wine</a></li>
+            <li><a class="slot-nav-menu-link" href="/spirits/" aria-current="page">Spirits</a></li>
+            <li><a class="slot-nav-menu-link" href="/beer/">Beer</a></li>
+            <li><a class="slot-nav-menu-link" href="/ready-to-drink/">Ready to Drink</a></li>
+            <li><a class="slot-nav-menu-link" href="/mixers/">Mixers &amp; More</a></li>
+          </ul>
+        </nav>
+
+        <div class="st-nav-srch">
+          <button type="button" class="st-nav-icon-btn" popovertarget="nav-search-popover" popovertargetaction="toggle" aria-label="Search products">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <path d="m21 21-4.3-4.3"></path>
+            </svg>
+          </button>
+        </div>
+
+        <div class="st-nav-acct">
+          <button type="button" class="st-nav-icon-btn" popovertarget="nav-info-popover" popovertargetaction="toggle" aria-label="Store info and account">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path>
+              <circle cx="12" cy="7" r="4"></circle>
+            </svg>
+          </button>
+        </div>
+
+        <div class="st-nav-cart">
+          <button type="button" class="st-nav-icon-btn" popovertarget="nav-cart-popover" popovertargetaction="toggle" aria-label="View pickup list">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path>
+              <path d="M3 6h18"></path>
+              <path d="M16 10a4 4 0 0 1-8 0"></path>
+            </svg>
+            <span class="slot-nav-cart-count" id="cartQuantity">0</span>
+          </button>
+        </div>
+
+        <button type="button" id="drawer-open" class="st-nav-mobile-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="4" x2="20" y1="6" y2="6"></line>
+            <line x1="4" x2="20" y1="12" y2="12"></line>
+            <line x1="4" x2="20" y1="18" y2="18"></line>
+          </svg>
+          <span>Menu</span>
+        </button>
+      </div>
+
+      <div class="st-nav-rule" aria-hidden="true"></div>
+    </div>
+
+    <div id="nav-search-popover" class="nav-popover" popover="auto">
+      <div class="nav-popover__head">
+        <span class="nav-popover__title">Search the Palace</span>
+        <button type="button" class="nav-popover__close" popovertarget="nav-search-popover" popovertargetaction="hide" aria-label="Close search">&times;</button>
+      </div>
+      <search>
+        <form class="nav-popover__search-form" action="/products/" method="get">
+          <label for="header-search-input" class="visually-hidden">Search products</label>
+          <input id="header-search-input" name="search" type="search" class="slot-nav-search-field" placeholder="Whiskey, wine, beer..." autocomplete="off">
+          <button type="submit" class="nav-popover__submit">Go</button>
+        </form>
+      </search>
+    </div>
+
+    <div id="nav-info-popover" class="nav-popover" popover="auto">
+      <div class="nav-popover__head">
+        <span class="nav-popover__title">The Palace Court</span>
+        <button type="button" class="nav-popover__close" popovertarget="nav-info-popover" popovertargetaction="hide" aria-label="Close menu">&times;</button>
+      </div>
+      <ul class="nav-popover__links">
+        <li><a href="/about/">About the Palace <span aria-hidden="true">&rarr;</span></a></li>
+        <li><a href="/events/">Tastings &amp; Events <span aria-hidden="true">&rarr;</span></a></li>
+        <li><a href="/contact/">Store Hours &amp; Map <span aria-hidden="true">&rarr;</span></a></li>
+        <li><a href="/products/">Shop All Categories <span aria-hidden="true">&rarr;</span></a></li>
+      </ul>
+    </div>
+
+    <div id="nav-cart-popover" class="nav-popover" popover="auto">
+      <div class="nav-popover__head">
+        <span class="nav-popover__title">In-Store Pickup List</span>
+        <button type="button" class="nav-popover__close" popovertarget="nav-cart-popover" popovertargetaction="hide" aria-label="Close pickup list">&times;</button>
+      </div>
+      <p id="pickup-bag-empty" class="nav-popover__empty">Your pickup inquiry list is empty. Browse our categories or visit us at 5951 Alma Rd, McKinney, TX 75070.</p>
+      <ul id="pickup-bag-items" class="nav-popover__links" hidden></ul>
+      <div style="display:flex;gap:8px;margin-top:10px;">
+        <a href="/products/" class="nav-popover__cta">Browse Bottles</a>
+        <button type="button" id="pickup-bag-clear" class="nav-popover__close" style="padding:0 12px;" hidden>Clear</button>
+      </div>
+    </div>
+  </header>
+
+  <dialog class="Drawer" id="mobile-nav-drawer" aria-label="Mobile Navigation">
+    <div class="Drawer-scroller">
+      <nav class="Drawer-sheet" aria-label="Mobile Primary">
+        <div class="Drawer-head">
+          <span class="Drawer-title">Liquor Palace</span>
+          <button id="drawer-close" type="button" class="Drawer-close" aria-label="Close menu" autofocus>&times;</button>
+        </div>
+        <ul class="Drawer-list">
+          <li><a href="/">Home <span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/wine/">Wine <span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/spirits/" aria-current="page">Spirits <span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/beer/">Beer <span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/ready-to-drink/">Ready to Drink <span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/mixers/">Mixers &amp; More <span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/products/">All Categories <span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/about/">About <span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/contact/">Find Us <span aria-hidden="true">&rarr;</span></a></li>
+        </ul>
+        <div class="Drawer-footer">
+          <strong>5951 Alma Rd, McKinney, TX 75070</strong><br>
+          Mon–Sat 10am–9pm · Sunday closed<br>
+          21+ with valid ID
+        </div>
+      </nav>
+    </div>
+  </dialog>
+
+  <main id="main-content" class="catalog-page">
+    <div class="catalog-container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/" aria-label="Home">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+            <path fill-rule="evenodd" d="M9.293 2.293a1 1 0 0 1 1.414 0l7 7A1 1 0 0 1 17 11h-1v6a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1v-3a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v3a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-6H3a1 1 0 0 1-.707-1.707l7-7Z" clip-rule="evenodd" />
+          </svg>
+        </a>
+        <span aria-hidden="true">&rsaquo;</span> <a href="/products/">Products</a> <span aria-hidden="true">&rsaquo;</span> <span class="breadcrumb__current">Spirits</span>
+      </nav>
+
+      <h1 class="catalog-title">Spirits</h1>
+
+      <div class="catalog-toolbar">
+        <div id="active-filter-chip" class="filter-chip">
+          <span id="active-filter-label">No filters applied</span>
+          <button type="button" id="active-filter-clear" class="filter-chip__clear" aria-label="Clear filters" hidden>&times;</button>
+        </div>
+
+        <div class="catalog-sort">
+          <label for="catalog-sort" class="visually-hidden">Sort products</label>
+          <select id="catalog-sort">
+            <option value="best-selling">Best Selling</option>
+            <option value="name-asc">Name: A to Z</option>
+            <option value="name-desc">Name: Z to A</option>
+          </select>
         </div>
       </div>
-    </section>
-  </main>
-  
-  <footer class="site-footer">
-    <div class="container site-footer__inner">
-      <div class="site-footer__brand">
-        <img src="/liquor-palace-icon.svg" alt="" class="site-footer__icon" width="32" height="32" loading="lazy">
-        <span>Liquor Palace</span>
+
+      <div class="catalog-layout">
+        <aside class="catalog-sidebar" aria-label="Filters">
+          <details class="filter-group" open>
+            <summary>Collections</summary>
+            <ul class="filter-options">
+              <li class="filter-option"><input type="checkbox" id="col-new" value="new arrivals" data-filter-checkbox data-filter-type="collection"><label for="col-new">New Arrivals</label></li>
+              <li class="filter-option"><input type="checkbox" id="col-spirits" value="top selling spirits" data-filter-checkbox data-filter-type="collection"><label for="col-spirits">Top Selling Spirits</label></li>
+              <li class="filter-option"><input type="checkbox" id="col-beer" value="top selling beer" data-filter-checkbox data-filter-type="collection"><label for="col-beer">Top Selling Beer</label></li>
+              <li class="filter-option"><input type="checkbox" id="col-rtd" value="top selling ready to drink" data-filter-checkbox data-filter-type="collection"><label for="col-rtd">Top Selling Ready To Drink</label></li>
+              <li class="filter-option"><input type="checkbox" id="col-wine" value="top selling wines" data-filter-checkbox data-filter-type="collection"><label for="col-wine">Top Selling Wines</label></li>
+            </ul>
+          </details>
+
+          <details class="filter-group" open>
+            <summary>Category</summary>
+            <ul class="filter-options">
+              <li class="filter-option"><input type="checkbox" id="sp-whiskey" value="whiskey" data-filter-checkbox><label for="sp-whiskey">Whiskey &amp; Bourbon</label></li>
+              <li class="filter-option"><input type="checkbox" id="sp-tequila" value="tequila" data-filter-checkbox><label for="sp-tequila">Tequila &amp; Mezcal</label></li>
+              <li class="filter-option"><input type="checkbox" id="sp-vodka" value="vodka" data-filter-checkbox><label for="sp-vodka">Vodka</label></li>
+              <li class="filter-option"><input type="checkbox" id="sp-rum" value="rum" data-filter-checkbox><label for="sp-rum">Rum &amp; Gin</label></li>
+            </ul>
+          </details>
+
+          <details class="filter-group">
+            <summary>Price</summary>
+            <p class="filter-note">In-store pricing only. Stop by 5951 Alma Rd for current shelf prices and case specials.</p>
+          </details>
+
+          <details class="filter-group" open>
+            <summary>Match Type</summary>
+            <ul class="filter-options">
+              <li class="filter-option"><input type="checkbox" id="match-title" value="title"><label for="match-title">Title</label></li>
+              <li class="filter-option"><input type="checkbox" id="match-tag" value="tag"><label for="match-tag">Tag</label></li>
+              <li class="filter-option"><input type="checkbox" id="match-desc" value="description"><label for="match-desc">Description</label></li>
+            </ul>
+            <p class="filter-note">Search for products to filter by match type.</p>
+          </details>
+        </aside>
+
+        <section class="catalog-main" aria-label="Spirits inventory">
+          <div class="catalog-grid" data-catalog-grid>
+
+          </div>
+
+          <div class="catalog-empty" data-catalog-empty>
+            <p>Online catalog listings are being updated. Stop by 5951 Alma Rd for small-batch bourbons, Texas whiskeys, sipping tequilas, and fine cigars &amp; tobacco.</p>
+            <div class="catalog-empty__actions">
+              <a href="/contact/" class="visit-btn">Visit Store on Alma Rd</a>
+              <a href="/products/" class="band-header__all" style="align-self:center;">Browse All Categories &rarr;</a>
+            </div>
+          </div>
+
+          <div class="catalog-notice">
+            <p><strong>Free In-Store Pickup &amp; Special Orders:</strong> Looking for a specific bottle, keg, or event case? Visit us Mon–Sat 10am–9pm at 5951 Alma Rd, McKinney, TX 75070.</p>
+            <a href="/contact/" class="visit-btn">Store Info &amp; Directions</a>
+          </div>
+
+          <div class="catalog-pagination">
+            <div class="catalog-pagination__group">
+              <label for="items-per-page">Items per page</label>
+              <select id="items-per-page">
+                <option value="20" selected>20</option>
+                <option value="40">40</option>
+              </select>
+            </div>
+            <div>Page <strong>1</strong> of <strong>1</strong></div>
+          </div>
+        </section>
       </div>
-      <address class="site-footer__address">
-        5951 Alma Rd, McKinney, TX 75070 · Serving McKinney, Frisco, Allen &amp; Plano
-      </address>
-      <ul class="site-footer__nav" role="list">
-        <li><a href="/">Home</a></li>
-        <li><a href="/beer/">Beer</a></li>
-        <li><a href="/wine/">Wine</a></li>
-        <li><a href="/spirits/">Spirits</a></li>
-        <li><a href="/contact/">Find Us</a></li>
-      </ul>
-      <p class="site-footer__legal">
-        Must be 21 years of age or older to purchase alcoholic beverages. Please drink responsibly.
-      </p>
+    </div>
+  </main>
+
+  <footer class="st-footer-lf">
+    <div class="st-footer-sash" aria-hidden="true"></div>
+    <div class="st-footer-crown" aria-hidden="true">&#9819;</div>
+
+    <div class="st-footer-cols">
+      <section class="st-footer-brand">
+        <div class="st-footer-logo">
+          <picture>
+            <source srcset="/images/logo-footer.webp" type="image/webp">
+            <img src="/images/logo-footer.png" alt="Liquor Palace" width="240" height="60" loading="lazy">
+          </picture>
+        </div>
+        <p class="st-footer-tag">Your Texas palace for wine, spirits and beer.</p>
+        <address style="font-style: normal;">
+          <span class="slot-footer-contact-address">5951 Alma Rd</span>
+          <span class="slot-footer-contact-address">McKinney, TX 75070</span>
+          <!-- TODO: Add store phone number link once live -->
+          <span class="slot-footer-contact-phone">Phone: TBD</span>
+        </address>
+      </section>
+
+      <div class="st-footer-pages">
+        <h3>Pages</h3>
+        <ul>
+          <li><a href="/about/">About</a></li>
+          <li><a href="/events/">Events</a></li>
+          <li><a href="/contact/">Find Us</a></li>
+          <li><a href="/shipping-policy/">Shipping Policy</a></li>
+          <li><a href="/delivery-policy/">Delivery Policy</a></li>
+        </ul>
+      </div>
+
+      <div class="st-footer-extra">
+        <h3>Location</h3>
+        <div class="slot-footer-map">
+          <iframe
+            src="https://www.google.com/maps?q=5951+Alma+Rd+McKinney,+TX+75070&output=embed"
+            width="100%"
+            height="254"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Map of Liquor Palace at 5951 Alma Rd, McKinney, TX"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+    </div>
+
+    <div class="st-footer-base">
+      <div class="st-footer-legal">
+        <h3>Legal</h3>
+        <ul>
+          <li><a href="/privacy/">Privacy</a></li>
+          <li><a href="/terms/">Terms</a></li>
+        </ul>
+      </div>
+      <div class="st-footer-branding">
+        <span>Liquor Palace · McKinney, TX · 21+ with valid ID</span>
+      </div>
     </div>
   </footer>
 
-  <script type="module" src="/src/scripts/nav.ts"></script>
-  <script type="module" src="/src/scripts/scroll-reveal.ts"></script>
+  <script type="module" src="/src/scripts/site-ui.ts"></script>
+  <script type="module" src="/src/scripts/catalog.ts"></script>
 </body>
 </html>

@@ -3,189 +3,288 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Find Us &amp; Special Orders — Liquor Palace McKinney, TX</title>
-  <meta name="description" content="Visit Liquor Palace at 5951 Alma Rd, McKinney, TX 75070. Serving McKinney, Frisco, Allen, and Plano. Directions, special orders, and event planning.">
-  
-  <meta property="og:title" content="Find Us &amp; Special Orders — Liquor Palace McKinney, TX">
-  <meta property="og:description" content="Visit us at 5951 Alma Rd in McKinney. Map, directions, special orders, kegs, and case inquiries.">
+  <title>Find Us | Liquor Palace - McKinney, TX</title>
+  <meta name="description" content="Visit Liquor Palace at 5951 Alma Rd, McKinney, TX 75070. Store hours, directions, and special orders.">
+
+  <meta property="og:title" content="Find Us | Liquor Palace - McKinney, TX">
+  <meta property="og:description" content="Visit Liquor Palace at 5951 Alma Rd, McKinney, TX 75070. Store hours, directions, and special orders.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://liquorpalacetx.com/contact/">
-  <meta property="og:image" content="/og-image.svg">
+  <meta property="og:url" content="https://www.liquorpalacetx.com/contact/">
+  <meta property="og:image" content="/images/lp-heroA.jpg">
   <meta name="twitter:card" content="summary_large_image">
 
-  <link rel="icon" href="/liquor-palace-icon.svg" type="image/svg+xml">
-  
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <link rel="preload" as="image" href="/images/logo-light.webp" type="image/webp">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
 
   <link rel="stylesheet" href="/src/styles/main.css">
-
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "LiquorStore",
-    "name": "Liquor Palace",
-    "image": "https://liquorpalacetx.com/og-image.svg",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "5951 Alma Rd",
-      "addressLocality": "McKinney",
-      "addressRegion": "TX",
-      "postalCode": "75070",
-      "addressCountry": "US"
-    },
-    "geo": {
-      "@type": "GeoCoordinates",
-      "latitude": 33.1721,
-      "longitude": -96.6985
-    },
-    "areaServed": [
-      { "@type": "City", "name": "McKinney" },
-      { "@type": "City", "name": "Frisco" },
-      { "@type": "City", "name": "Allen" },
-      { "@type": "City", "name": "Plano" }
-    ],
-    "openingHoursSpecification": [
-      {
-        "@type": "OpeningHoursSpecification",
-        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-        "opens": "10:00",
-        "closes": "21:00"
-      }
-    ]
-  }
-  </script>
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to main content</a>
-  
-  <header class="site-header" id="site-header">
-    <div class="container">
-      <nav class="nav" aria-label="Main Navigation">
-        <a href="/" class="nav__logo" aria-label="Liquor Palace Home">
-          <img src="/liquor-palace-icon.svg" alt="Liquor Palace Shield Logo" class="nav__logo-img" width="44" height="44">
-          <span>Liquor Palace</span>
-        </a>
-        
-        <button class="nav__toggle" aria-expanded="false" aria-controls="primary-menu" aria-label="Toggle navigation menu">
-          <span class="nav__toggle-bar"></span>
-          <span class="nav__toggle-bar"></span>
-          <span class="nav__toggle-bar"></span>
+
+  <dialog id="age-gate-dialog" class="age-gate" aria-labelledby="age-gate-title" closedby="none">
+    <div class="age-gate__icon" aria-hidden="true">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true">
+        <path stroke-linecap="round" stroke-linejoin="round" d="m11.25 11.25.041-.02a.75.75 0 0 1 1.063.852l-.708 2.836a.75.75 0 0 0 1.063.853l.041-.021M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Zm-9-3.75h.008v.008H12V8.25Z" />
+      </svg>
+    </div>
+    <h1 class="age-gate__title" id="age-gate-title">Age Verification</h1>
+    <p class="age-gate__copy">Please confirm that you are old enough to consume alcohol.</p>
+    <form method="dialog">
+      <button type="submit" value="enter" class="age-gate__btn" autofocus>Enter</button>
+    </form>
+    <p class="age-gate__note">You must be 21 or older to enter this site.</p>
+  </dialog>
+
+  <header class="site-header">
+    <div class="st-nav-lp">
+      <div class="st-nav-ann">
+        Free in-store pickup ◆ Mon–Sat 10am–9pm ◆ 21+ with valid ID
+      </div>
+
+      <div class="st-nav-bar">
+        <div class="st-nav-logo">
+          <a href="/" aria-label="Liquor Palace Home">
+            <picture>
+              <source srcset="/images/logo-light.webp" type="image/webp">
+              <img src="/images/logo-light.png" alt="Liquor Palace" width="180" height="45">
+            </picture>
+          </a>
+        </div>
+
+        <nav class="st-nav-menu" aria-label="Primary">
+          <ul class="slot-nav-links">
+            <li><a class="slot-nav-menu-link" href="/wine/">Wine</a></li>
+            <li><a class="slot-nav-menu-link" href="/spirits/">Spirits</a></li>
+            <li><a class="slot-nav-menu-link" href="/beer/">Beer</a></li>
+            <li><a class="slot-nav-menu-link" href="/ready-to-drink/">Ready to Drink</a></li>
+            <li><a class="slot-nav-menu-link" href="/mixers/">Mixers &amp; More</a></li>
+          </ul>
+        </nav>
+
+        <div class="st-nav-srch">
+          <button type="button" class="st-nav-icon-btn" popovertarget="nav-search-popover" popovertargetaction="toggle" aria-label="Search products">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <path d="m21 21-4.3-4.3"></path>
+            </svg>
+          </button>
+        </div>
+
+        <div class="st-nav-acct">
+          <button type="button" class="st-nav-icon-btn" popovertarget="nav-info-popover" popovertargetaction="toggle" aria-label="Store info and account">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path>
+              <circle cx="12" cy="7" r="4"></circle>
+            </svg>
+          </button>
+        </div>
+
+        <div class="st-nav-cart">
+          <button type="button" class="st-nav-icon-btn" popovertarget="nav-cart-popover" popovertargetaction="toggle" aria-label="View pickup list">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path>
+              <path d="M3 6h18"></path>
+              <path d="M16 10a4 4 0 0 1-8 0"></path>
+            </svg>
+            <span class="slot-nav-cart-count" id="cartQuantity">0</span>
+          </button>
+        </div>
+
+        <button type="button" id="drawer-open" class="st-nav-mobile-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="4" x2="20" y1="6" y2="6"></line>
+            <line x1="4" x2="20" y1="12" y2="12"></line>
+            <line x1="4" x2="20" y1="18" y2="18"></line>
+          </svg>
+          <span>Menu</span>
         </button>
-        
-        <ul class="nav__links" id="primary-menu" role="list">
-          <li><a href="/" class="nav__link">Home</a></li>
-          <li><a href="/beer/" class="nav__link">Beer</a></li>
-          <li><a href="/wine/" class="nav__link">Wine</a></li>
-          <li><a href="/spirits/" class="nav__link">Spirits</a></li>
-          <li><a href="/contact/" class="nav__link nav__link--active" aria-current="page">Find Us</a></li>
-        </ul>
-      </nav>
+      </div>
+
+      <div class="st-nav-rule" aria-hidden="true"></div>
+    </div>
+
+    <div id="nav-search-popover" class="nav-popover" popover="auto">
+      <div class="nav-popover__head">
+        <span class="nav-popover__title">Search the Palace</span>
+        <button type="button" class="nav-popover__close" popovertarget="nav-search-popover" popovertargetaction="hide" aria-label="Close search">&times;</button>
+      </div>
+      <search>
+        <form class="nav-popover__search-form" action="/products/" method="get">
+          <label for="header-search-input" class="visually-hidden">Search products</label>
+          <input id="header-search-input" name="search" type="search" class="slot-nav-search-field" placeholder="Whiskey, wine, beer..." autocomplete="off">
+          <button type="submit" class="nav-popover__submit">Go</button>
+        </form>
+      </search>
+    </div>
+
+    <div id="nav-info-popover" class="nav-popover" popover="auto">
+      <div class="nav-popover__head">
+        <span class="nav-popover__title">The Palace Court</span>
+        <button type="button" class="nav-popover__close" popovertarget="nav-info-popover" popovertargetaction="hide" aria-label="Close menu">&times;</button>
+      </div>
+      <ul class="nav-popover__links">
+        <li><a href="/about/">About the Palace <span aria-hidden="true">&rarr;</span></a></li>
+        <li><a href="/events/">Tastings &amp; Events <span aria-hidden="true">&rarr;</span></a></li>
+        <li><a href="/contact/">Store Hours &amp; Map <span aria-hidden="true">&rarr;</span></a></li>
+        <li><a href="/products/">Shop All Categories <span aria-hidden="true">&rarr;</span></a></li>
+      </ul>
+    </div>
+
+    <div id="nav-cart-popover" class="nav-popover" popover="auto">
+      <div class="nav-popover__head">
+        <span class="nav-popover__title">In-Store Pickup List</span>
+        <button type="button" class="nav-popover__close" popovertarget="nav-cart-popover" popovertargetaction="hide" aria-label="Close pickup list">&times;</button>
+      </div>
+      <p id="pickup-bag-empty" class="nav-popover__empty">Your pickup inquiry list is empty. Browse our categories or visit us at 5951 Alma Rd, McKinney, TX 75070.</p>
+      <ul id="pickup-bag-items" class="nav-popover__links" hidden></ul>
+      <div style="display:flex;gap:8px;margin-top:10px;">
+        <a href="/products/" class="nav-popover__cta">Browse Bottles</a>
+        <button type="button" id="pickup-bag-clear" class="nav-popover__close" style="padding:0 12px;" hidden>Clear</button>
+      </div>
     </div>
   </header>
-  
-  <main id="main-content">
-    <section class="category-hero hero--has-bg" aria-labelledby="category-title" style="padding: clamp(4rem, 7vw, 5.5rem) 0 clamp(3.5rem, 6vw, 4.5rem);">
-      <div class="hero__bg" style="background-image: url('/images/store.jpg');" aria-hidden="true"></div>
-      <div class="container hero__content">
-        <span class="badge">Visit Our Store</span>
-        <h1 id="category-title">Find Us on <span class="gold italic">Alma Road</span></h1>
-        <hr class="gold-rule">
-        <p class="category-hero__intro" style="color: var(--color-cream); max-width: 620px;">
-          Stop by our retail store or contact our staff for special orders, keg requests, and event case planning.
-        </p>
-      </div>
-    </section>
-    
-    <section class="category-content">
-      <div class="container">
-        <div class="contact-grid">
-          <!-- Left: Store Details -->
-          <div class="contact-card scroll-reveal reveal-on-scroll">
-            <h2>Store Information</h2>
-            <ul class="contact-list">
-              <li class="contact-item">
-                <h3>Location</h3>
-                <address style="font-style: normal; color: var(--color-body-text); line-height: 1.6;">
-                  <strong>Liquor Palace</strong><br>
-                  5951 Alma Rd<br>
-                  McKinney, TX 75070
-                </address>
-              </li>
-              
-              <li class="contact-item">
-                <h3>Store Hours</h3>
-                <p style="margin-bottom: 0.35rem; font-size: 1.05rem; font-weight: 600; color: var(--color-body-text);">
-                  Monday – Saturday: 10:00 AM – 9:00 PM<br>
-                  <span style="color: var(--color-body-muted); font-weight: 500;">Sunday: Closed</span>
-                </p>
-              </li>
-              
-              <li class="contact-item">
-                <h3>Phone &amp; Orders</h3>
-                <p style="margin-bottom: 0.35rem; font-size: 1.05rem; color: var(--color-body-text);">
-                  TBD
-                </p>
-                <small style="color: var(--color-body-muted);">Call during store hours for stock checks and curbside holds.</small>
-              </li>
 
-              <li class="contact-item">
-                <h3>Email</h3>
-                <p style="margin-bottom: 0.35rem; font-size: 1.05rem; color: var(--color-body-text);">
-                  TBD
-                </p>
-                <small style="color: var(--color-body-muted);">For event planning, case orders, and customer requests.</small>
-              </li>
-            </ul>
-            
-            <div style="margin-top: 2rem; display: flex; flex-wrap: wrap; gap: 1rem;">
-              <a href="https://maps.google.com/?q=5951+Alma+Rd,+McKinney,+TX+75070" target="_blank" rel="noopener noreferrer" class="btn btn--primary">
-                Get Driving Directions
-              </a>
+  <dialog class="Drawer" id="mobile-nav-drawer" aria-label="Mobile Navigation">
+    <div class="Drawer-scroller">
+      <nav class="Drawer-sheet" aria-label="Mobile Primary">
+        <div class="Drawer-head">
+          <span class="Drawer-title">Liquor Palace</span>
+          <button id="drawer-close" type="button" class="Drawer-close" aria-label="Close menu" autofocus>&times;</button>
+        </div>
+        <ul class="Drawer-list">
+          <li><a href="/">Home <span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/wine/">Wine <span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/spirits/">Spirits <span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/beer/">Beer <span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/ready-to-drink/">Ready to Drink <span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/mixers/">Mixers &amp; More <span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/products/">All Categories <span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/about/">About <span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="/contact/" aria-current="page">Find Us <span aria-hidden="true">&rarr;</span></a></li>
+        </ul>
+        <div class="Drawer-footer">
+          <strong>5951 Alma Rd, McKinney, TX 75070</strong><br>
+          Mon–Sat 10am–9pm · Sunday closed<br>
+          21+ with valid ID
+        </div>
+      </nav>
+    </div>
+  </dialog>
+
+  <main id="main-content" class="lp-home-main">
+    <div class="lp-band-wrap" style="padding-block: 28px;">
+      <section class="visit-section" aria-labelledby="visit-heading">
+        <div class="visit-card">
+          <p class="visit-eye">Visit the Palace</p>
+          <h1 id="visit-heading" style="font-size: clamp(1.75rem, 1.3rem + 1.5vw, 2.35rem); margin: 6px 0 18px;">Come see us in person</h1>
+          <dl class="visit-dl">
+            <div>
+              <dt>Address</dt>
+              <dd>5951 Alma Rd<br>McKinney, TX 75070</dd>
             </div>
-          </div>
-          
-          <!-- Right: Interactive Map -->
-          <div class="location__map-frame scroll-reveal reveal-on-scroll" style="height: 100%; min-height: 420px;">
-            <iframe 
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3341.0!2d-96.6985!3d33.1721!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x864c15e4f0c1b3e5%3A0x0!2s5951+Alma+Rd%2C+McKinney%2C+TX+75070!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus"
-              width="600" 
-              height="450" 
-              loading="lazy" 
-              referrerpolicy="no-referrer-when-downgrade" 
-              title="Map of Liquor Palace at 5951 Alma Rd, McKinney, TX"
-              allowfullscreen>
-            </iframe>
+            <div>
+              <dt>Hours</dt>
+              <dd>Mon–Sat 10am–9pm<br>Sunday closed</dd>
+            </div>
+            <div>
+              <dt>Phone</dt>
+              <!-- TODO: Replace with real store phone number -->
+              <dd>TBD</dd>
+            </div>
+            <div>
+              <dt>Email</dt>
+              <!-- TODO: Replace with real store email address -->
+              <dd>TBD</dd>
+            </div>
+          </dl>
+          <p class="visit-ask">Looking for a certain bottle, keg, or event case? Stop by and ask our staff — if we don't carry it, we'll do our best to order it.</p>
+          <div class="visit-cta">
+            <a href="https://www.google.com/maps/search/?api=1&query=5951+Alma+Rd+McKinney+TX+75070" target="_blank" rel="noopener noreferrer" class="visit-btn">Get directions</a>
+            <a href="/products/" class="visit-txt-link">Browse Categories &rarr;</a>
           </div>
         </div>
-      </div>
-    </section>
+
+        <div class="visit-ph">
+          <picture>
+            <source srcset="/images/lp-heroB.webp" type="image/webp">
+            <img src="/images/lp-heroB.jpg" alt="Shelves of wine bottles at Liquor Palace" width="1200" height="900">
+          </picture>
+          <div class="visit-tag">
+            <b>Open Mon–Sat</b>
+            <span>10am – 9pm</span>
+          </div>
+        </div>
+      </section>
+    </div>
   </main>
-  
-  <footer class="site-footer">
-    <div class="container site-footer__inner">
-      <div class="site-footer__brand">
-        <img src="/liquor-palace-icon.svg" alt="" class="site-footer__icon" width="32" height="32" loading="lazy">
-        <span>Liquor Palace</span>
+
+  <footer class="st-footer-lf">
+    <div class="st-footer-sash" aria-hidden="true"></div>
+    <div class="st-footer-crown" aria-hidden="true">&#9819;</div>
+
+    <div class="st-footer-cols">
+      <section class="st-footer-brand">
+        <div class="st-footer-logo">
+          <picture>
+            <source srcset="/images/logo-footer.webp" type="image/webp">
+            <img src="/images/logo-footer.png" alt="Liquor Palace" width="240" height="60" loading="lazy">
+          </picture>
+        </div>
+        <p class="st-footer-tag">Your Texas palace for wine, spirits and beer.</p>
+        <address style="font-style: normal;">
+          <span class="slot-footer-contact-address">5951 Alma Rd</span>
+          <span class="slot-footer-contact-address">McKinney, TX 75070</span>
+          <!-- TODO: Add store phone number link once live -->
+          <span class="slot-footer-contact-phone">Phone: TBD</span>
+        </address>
+      </section>
+
+      <div class="st-footer-pages">
+        <h3>Pages</h3>
+        <ul>
+          <li><a href="/about/">About</a></li>
+          <li><a href="/events/">Events</a></li>
+          <li><a href="/contact/">Find Us</a></li>
+          <li><a href="/shipping-policy/">Shipping Policy</a></li>
+          <li><a href="/delivery-policy/">Delivery Policy</a></li>
+        </ul>
       </div>
-      <address class="site-footer__address">
-        5951 Alma Rd, McKinney, TX 75070
-      </address>
-      <ul class="site-footer__nav" role="list">
-        <li><a href="/">Home</a></li>
-        <li><a href="/beer/">Beer</a></li>
-        <li><a href="/wine/">Wine</a></li>
-        <li><a href="/spirits/">Spirits</a></li>
-        <li><a href="/contact/">Find Us</a></li>
-      </ul>
-      <p class="site-footer__legal">
-        Must be 21 years of age or older to purchase alcoholic beverages. Please drink responsibly.
-      </p>
+
+      <div class="st-footer-extra">
+        <h3>Location</h3>
+        <div class="slot-footer-map">
+          <iframe
+            src="https://www.google.com/maps?q=5951+Alma+Rd+McKinney,+TX+75070&output=embed"
+            width="100%"
+            height="254"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Map of Liquor Palace at 5951 Alma Rd, McKinney, TX"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+    </div>
+
+    <div class="st-footer-base">
+      <div class="st-footer-legal">
+        <h3>Legal</h3>
+        <ul>
+          <li><a href="/privacy/">Privacy</a></li>
+          <li><a href="/terms/">Terms</a></li>
+        </ul>
+      </div>
+      <div class="st-footer-branding">
+        <span>Liquor Palace · McKinney, TX · 21+ with valid ID</span>
+      </div>
     </div>
   </footer>
 
-  <script type="module" src="/src/scripts/nav.ts"></script>
-  <script type="module" src="/src/scripts/scroll-reveal.ts"></script>
+  <script type="module" src="/src/scripts/site-ui.ts"></script>
+
 </body>
 </html>
